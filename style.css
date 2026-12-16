@@ -1,0 +1,163 @@
+/* ================= @Media ================= */
+/*
+0 - 320px
+320px - 500px
+500px - 740px
+740px - 980px
+980px - 1200px
+1200px - ++++
+*/
+
+/* ================= Global ================= */
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    border-top: 20px solid #FFB3F1;
+    font-family: "BJCree", sans-serif;
+    font-weight: 500;
+    color: #1a1a1a;
+    line-height: 1.25;
+    padding: 80px;
+}
+
+.bjcree-regular {
+    font-family: "BJCree", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.bjcree-bold {
+    font-family: "BJCree", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h2 {
+    color: #B10091;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-bottom: 2px solid #6E987C;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    margin-top: 16px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 800;
+}
+
+h3 + p {
+    font-size: 14px;
+}
+
+h4 {
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 16px;
+}
+
+h4 + p {
+    font-size: 14px;
+}
+
+ul {
+    list-style: disc;
+    list-style-position: inside;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+ul li::marker {
+    color: #B10091;
+}
+
+/* ================= Header ================= */
+
+header .brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #830085;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 20px;
+    line-height: 1;
+}
+
+header div {
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+header ul {
+    list-style: none;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+header ul li {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+header ul li a {
+    color: #1a1a1a;
+    text-decoration-color: #B10091;
+    text-underline-offset: 4px;
+}
+
+/* ================= Main ================= */
+
+main {
+    display: flex;
+    gap: 40px;
+    margin: 40px 0 80px 0;
+}
+
+main aside {
+    width: 30%;
+}
+
+main > div {
+    width: 70%;
+}
+
+@media (max-width: 740px) {
+    main {
+        flex-direction: column;
+    }
+
+    main aside,
+    main > div {
+        width: 100%;
+    }
+}
+
+/* ================= Footer ================= */
+
+footer p {
+    text-align: center;
+    color: #830085;
+    padding: 40px 0 0 0;
+    border-top: 8px solid #B2DABF;
+}
